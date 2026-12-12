@@ -1,0 +1,1002 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    z-index: 9999;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.493);
+    backdrop-filter: blur(14px);
+    background-color: rgba(0, 0, 0, 0.459);
+}
+
+.first-blok {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo img {
+    width: 80px;
+    color: white;
+    padding: 10px;
+    margin-left: 30px
+}
+
+header nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+header nav a {
+    text-decoration: none;
+    color: white;
+    transition: .4s;
+    margin: 0 20px;
+
+}
+
+header nav a:hover {
+    color: blue;
+    transform: scale(1.1);
+}
+
+
+.font,.mobilefont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+    padding: 20px;
+}
+
+.font,.mobilefont li {
+    font-size: 20px;
+    color: white;
+}
+
+.mobilefont{
+    display: none;
+}
+
+
+.menu-button {
+    width: 80px;
+    height: 80px;
+    display: none;
+    background-color: black;
+    border-radius: 50%;
+    color: white;
+    font-size: 40px;
+    align-items: center;
+    justify-content: center;
+}
+
+#menu:checked~.info {
+    opacity: 1;
+    transform: translateX(0px);
+}
+
+#menu {
+    display: none;
+}
+
+
+
+
+.banner {
+    width: 100%;
+    height: 85vh;
+    background-image: url(./fon.svg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    padding-bottom: 30px;
+    padding-left: 90px;
+    justify-content: end;
+    align-items: start;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.banner div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+
+.banner h2 {
+    color: white;
+    font-size: 70px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.banner button {
+    padding: 15px 20px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.banner button:first-child {
+    width: max-content;
+    background-color: rgb(89, 89, 255);
+    color: white;
+    border: none;
+    border-radius: 2px;
+    border-color: black;
+    transition: .4s;
+}
+
+.banner button:last-child {
+    width: 230px;
+    background-color: transparent;
+    color: white;
+    border-color: rgba(255, 255, 255, 0.438);
+    transition: .4s;
+}
+
+
+.banner button:first-child:hover {
+    background-color: blue;
+}
+
+.banner button:last-child:hover {
+    border-color: white;
+}
+
+.Special-offer_title h3 {
+    font-size: 50px;
+    padding: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.Special-offer_Box {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.Special-offer_Product {
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.Special-offer_Product div,
+.Special-offer_Product1 div {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+.Special-offer_Product1 div {
+    position: absolute;
+}
+
+.Special-offer_Product img {
+    width: 600px;
+    height: 400px;
+    object-fit: cover;
+    margin: 5px;
+}
+
+.Special-offer_Product a:first-child {
+    text-decoration: none;
+    color: Black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+
+
+.Special-offer_Product .more {
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.Special-offer_title1 {
+    font-size: 50px;
+    padding: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.Special-offer_Box1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    gap: 15px;
+    padding-top: 100px;
+}
+
+.Special-offer_Box1 button {
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    color: black;
+    background-color: transparent;
+    color: white;
+    border-color: whitesmoke;
+    transition: 0.4s;
+}
+
+.Special-offer_Box1 button:hover {
+    border: 2px solid white;
+}
+
+
+
+.Special-offer_Box2 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-top: 100px;
+    margin-top: 50px;
+
+}
+
+.Special-offer_Box2 h2 {
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 20px;
+    font-size: 50px;
+}
+
+.Special-offer_Box2 h3 {
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 35px;
+    font-size: 30px;
+}
+
+.Special-offer_Box2 button {
+    padding: 15px 20px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    color: black;
+    background-color: transparent;
+}
+
+.Special-offer_Product1 {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    align-items: start;
+    flex-direction: column;
+}
+
+.Special-offer_Product1 img {
+    width: 600px;
+    height: 800px;
+    object-fit: cover;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.Special-offer_Product1 h2 {
+    text-align: center;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 35px;
+    cursor: pointer;
+    transition: 0.4s
+}
+
+.Special-offer_Product1 h2:hover {
+    color: rgb(82, 82, 248);
+}
+
+.Special-offer_Box2 button:hover {
+    border: 2px solid black;
+}
+
+.Drive {
+    width: 1600px;
+    height: 500px;
+    margin: 20px auto;
+    position: relative;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    background-image: url(https://cdn.trx.tradedealer.ru/1190/media/download/3UYKiR__mobilka2.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+.drive-info {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 20px;
+    padding-left: 40px;
+}
+
+.drive-info h2 {
+    color: white;
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.drive-info h3 {
+    color: white;
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.drive-info button {
+    width: 160px;
+    height: 50px;
+    border-color: transparent;
+    color: white;
+    background-color: rgb(89, 89, 255);
+    padding: 15px 20px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.Contact {
+    width: 100%;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    align-items: center;
+    background-image: url(https://www.bmw.ru/media/cache/thumb_webp/rc/2ygFb4Th/main/HJvimW__full-image-form-main.png);
+}
+
+.contact-titles {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-titles h2 {
+    font-size: 40px;
+    font-weight: 200;
+}
+
+.contact-titles h3 {
+    font-size: 20px;
+    font-weight: 100;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 15px;
+    padding: 0 50px;
+    width: 100%;
+}
+
+.contact-buttons button {
+    width: 130px;
+    height: 35px;
+    background-color: white;
+    color: rgb(89, 89, 255);
+    border-color: rgb(89, 89, 255);
+    border: 1px solid;
+    font-weight: 800;
+}
+
+.contact-buttons button:hover {
+    cursor: pointer;
+    border-color: rgb(20, 20, 243);
+    border: 2px solid rgb(89, 89, 255);
+
+}
+
+.Contact>form {
+    width: 50%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px 0;
+    gap: 30px;
+}
+
+.Contact-info {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.Contact-info input {
+    width: 90%;
+    height: 50px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.Contact-info select {
+    width: 90%;
+    height: 50px;
+}
+
+.Contact-info ul {
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    padding: 0 60px;
+}
+
+.checks {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    align-items: start;
+    padding: 0 50px;
+    flex-direction: column;
+}
+
+
+.checks-button {
+    padding: 0 50px;
+    width: 100%;
+}
+
+.checks-button button {
+    width: 100%;
+    height: 60px;
+    background-color: rgb(89, 89, 255);
+    color: white;
+    border: none;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+footer {
+    width: 100%;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.footer_info {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+    padding: 20px;
+    border-bottom: 1px solid rgb(218, 218, 218);
+}
+
+.footer_info div {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer_info div nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer_info h2 {
+    font-weight: 100;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer_info nav a {
+    padding: 1px 0px;
+    color: black;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    transition: 0.2s;
+}
+
+.footer_info nav a:hover {
+    color: blue;
+}
+
+.footer_info2 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.footer_info2 nav a {
+    font-size: 30px;
+    color: rgb(66, 66, 66);
+    transition: 0.2s;
+}
+
+.footer_info2 p {
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer_info2 {
+    border-bottom: 1px solid rgb(218, 218, 218);
+    padding: 20px;
+}
+
+.footer_info2 nav a:hover {
+    color: blue;
+    cursor: pointer;
+}
+
+.footer_info3 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.footer_info3 nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer_info3 nav a {
+    text-decoration: none;
+    color: black;
+    transition: 0.2s;
+}
+
+.footer_info3 p {
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer_info3 nav a:hover {
+    color: blue;
+    cursor: pointer;
+}
+
+/* //.............................................................. */
+
+@media(min-width : 1200px) and (max-width : 1400px) {
+
+    .Drive {
+        width: 100%;
+    }
+
+    .Special-offer_Box1 {
+        flex-wrap: wrap;
+    }
+
+    .Special-offer_Product1 img {
+        width: 100%;
+    }
+
+    .Special-offer_Box2 {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .Special-offer_Product img {
+        width: 100%;
+    }
+}
+
+@media(min-width : 1024px) and (max-width : 1200px) {
+    .Drive {
+        width: 100%;
+    }
+
+    .Special-offer_Box1 {
+        flex-wrap: wrap;
+    }
+
+    .Special-offer_Product1 img {
+        width: 100%;
+    }
+
+    .Special-offer_Box2 {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .Special-offer_Product img {
+        width: 100%;
+    }
+}
+
+@media(min-width : 768px) and (max-width : 1024px) {
+    .Drive {
+        width: 100%;
+    }
+
+    .Special-offer_Box1 {
+        flex-wrap: wrap;
+    }
+
+    .Special-offer_Product1 img {
+        width: 100%;
+    }
+
+    .Special-offer_Box2 {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .Special-offer_Product img {
+        width: 100%;
+    }
+
+    .header {
+        position: relative;
+    }
+    .font{
+        display: none;
+    }
+    .mobilefont{
+        display: flex;
+    }
+    .first-blok{
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .first-blok nav {
+        top: 100%;
+        right: -300px;
+        opacity: 0;
+        width: 300px;
+        gap: 10px;
+        padding: 20px;
+        background: black;
+        position: absolute;
+        flex-direction: column;
+        transition: .4s;
+    }
+    .first-blok nav a {
+        text-decoration: none;
+        color: #000000;
+        transition: .4s;
+        font-size: 20px;
+        padding: 10px;
+        margin: 0 20px;
+        width: 100%;
+        background: white;
+    }
+     #menu:checked ~ nav{
+        opacity: 1;
+        right: 0;
+    }
+
+    .menu-button {
+
+        display: flex;
+
+    }
+
+    footer {
+        flex-wrap: wrap;
+    }
+
+    .footer_info {
+        flex-wrap: wrap;
+    }
+}
+
+@media(min-width : 552px) and (max-width : 768px) {
+    .Drive {
+        width: 100%;
+    }
+
+    .Special-offer_Box1 {
+        flex-wrap: wrap;
+    }
+
+    .Special-offer_Product1 img {
+        width: 100%;
+    }
+
+    .Special-offer_Box2 {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .Special-offer_Product img {
+        width: 100%;
+    }
+
+    .header {
+        position: relative;
+    }
+    .font{
+        display: none;
+    }
+    .mobilefont{
+        display: flex;
+    }
+    .first-blok{
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .first-blok nav {
+        top: 100%;
+        right: -300px;
+        opacity: 0;
+        width: 300px;
+        gap: 10px;
+        padding: 20px;
+        background: black;
+        position: absolute;
+        flex-direction: column;
+        transition: .4s;
+    }
+    .first-blok nav a {
+        text-decoration: none;
+        color: #000000;
+        transition: .4s;
+        font-size: 20px;
+        padding: 10px;
+        margin: 0 20px;
+        width: 100%;
+        background: white;
+    }
+     #menu:checked ~ nav{
+        opacity: 1;
+        right: 0;
+    }
+
+    .menu-button {
+
+        display: flex;
+
+    }
+
+    footer {
+        flex-wrap: wrap;
+    }
+
+    .footer_info {
+        flex-wrap: wrap;
+    }
+
+    .footer_info3 nav{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: start;
+        gap: 5px;
+    }
+
+    .footer_info3 p{
+        font-size: 16px;
+        font-family: Arial, Helvetica, sans-serif ;
+
+    }
+    .Contact>form{
+        width: 100%;
+    }
+    
+    .footer_info3{
+        flex-direction: column;
+        align-items: start;
+    }
+
+     .banner{
+        padding-left: 5px;
+    }
+
+
+}
+
+@media(max-width : 552px) {
+    .Drive {
+        width: 100%;
+    }
+
+    .Special-offer_Box1 {
+        flex-wrap: wrap;
+    }
+
+    .Special-offer_Product1 img {
+        width: 100%;
+    }
+
+    .Special-offer_Box2 {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .Special-offer_Product img {
+        width: 100%;
+    }
+    .header {
+        position: relative;
+    }
+    .font{
+        display: none;
+    }
+    .mobilefont{
+        display: flex;
+    }
+    .first-blok{
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .first-blok nav {
+        top: 100%;
+        right: -300px;
+        opacity: 0;
+        width: 100%;
+        gap: 10px;
+        padding: 20px;
+        background: black;
+        position: absolute;
+        flex-direction: column;
+        transition: .4s;
+    }
+    .first-blok nav a {
+        text-decoration: none;
+        color: #000000;
+        transition: .4s;
+        font-size: 20px;
+        padding: 10px;
+        margin: 0 20px;
+        width: 100%;
+        background: white;
+    }
+     #menu:checked ~ nav{
+        opacity: 1;
+        right: 0;
+    }
+
+    .menu-button {
+
+        display: flex;
+
+    }
+
+    footer {
+        flex-wrap: wrap;
+    }
+
+    .footer_info {
+        flex-wrap: wrap;
+    }
+
+    .footer_info3 nav{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: start;
+        gap: 5px;
+    }
+
+    .footer_info3 p{
+        font-size: 16px;
+        font-family: Arial, Helvetica, sans-serif ;
+        
+    }
+    .Contact>form{
+        width: 100%;
+    }
+    
+    .footer_info3{
+        flex-direction: column;
+        align-items: start;
+    }
+    .banner{
+        padding-left: 5px;
+    }
+
+    .banner h2{
+        font-size: 50px;
+    }
+
+    .footer_info div{
+        width: 100%;
+    }
+
+    .logo img{
+        margin-left: 0;
+    }
+
+    .banner div{
+        flex-wrap: wrap;
+        justify-content: start;
+    }
+
+    .Special-offer_title1{
+        font-size: 30px;
+        padding: 10px;
+    }
+    .Special-offer_Product1 img{
+        height: 600px;
+    }
+
+    .Special-offer_Box2 h2{
+        font-size: 30px;
+
+    }
+
+    .Special-offer_Box1,.Special-offer_Box2{
+        padding-top: 30px;
+    }
+
+    .drive-info{
+        padding-left: 0;
+    }
+    .Contact{
+        padding: 5px;
+    }
+    .footer_info2{
+        flex-direction: column;
+        align-items: start;
+        gap: 10px;
+    }
+    .banner h2{
+        font-size: 30px;
+    }
+    .banner{
+        height: 70vh;
+
+    }
+    .Special-offer_title h3{
+        padding: 5px;
+        font-size: 30px;
+    }
+}
