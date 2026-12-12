@@ -996,4 +996,7 @@ footer {
         padding: 5px;
         font-size: 30px;
     }
+
+    .Contact-info input{
+        font-size: 17px;
 }
